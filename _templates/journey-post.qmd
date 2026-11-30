@@ -1,0 +1,19 @@
+---
+title: "Week N: <what this stretch was about>"
+date: YYYY-MM-DD
+description: "<one line for the post listing>"
+categories: [journey]
+draft: true
+---
+
+## What I set out to do
+
+## What I actually did
+
+## The gate
+
+<!-- Passed or failed, and how it went. Tell it straight, failures included. -->
+
+## What didn't work
+
+## What I'm changing next

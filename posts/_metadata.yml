@@ -1,0 +1,9 @@
+# Applies to every post in posts/.
+
+author: "Tanvir"
+
+# Never re-run a post's code during a full render or in CI. Code only runs when you
+# render or preview that post yourself; the results are saved in _freeze/ (commit it).
+freeze: true
+
+title-block-banner: true

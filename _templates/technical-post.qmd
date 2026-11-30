@@ -1,0 +1,25 @@
+---
+title: "<the concept>"
+date: YYYY-MM-DD
+description: "<one line for the post listing>"
+categories: [month-1]
+draft: true
+---
+
+## The question
+
+## The intuition
+
+## The math
+
+<!-- LaTeX works: inline $\nabla_z L = p - y$, or display $$...$$ -->
+
+## The code
+
+```{python}
+# Runs when you preview or render this post. Output is saved in _freeze/.
+```
+
+## What tripped me up
+
+## References

@@ -1,0 +1,13 @@
+---
+title: "About"
+# Once you've written this page: delete the next line, and uncomment `about.qmd` in _quarto.yml.
+draft: true
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/tanparhar
+---
+
+<!-- Yours to write: who you are, what you're doing here, and why. -->
